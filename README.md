@@ -1,1 +1,2 @@
-"Adicionando README ao reposit�rio" 
+# Javascript Prática
+Repositório para estudos e práticas do **_javascript_**
